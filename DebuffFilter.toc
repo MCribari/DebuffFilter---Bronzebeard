@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: DebuffFilter
+## Version: v4.8 (3.3.5a TBC)
+## Author: Xyz, Asuri, Evolve
+## SavedVariables: DebuffFilterDB
+
+Embeds.xml
+DebuffFilter.lua
